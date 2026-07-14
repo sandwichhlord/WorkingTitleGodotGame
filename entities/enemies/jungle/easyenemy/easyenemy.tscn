@@ -13,18 +13,17 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3o6vc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_evu7n"]
-size = Vector2(65.00001, 65)
+size = Vector2(22.250002, 21.25)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nt4vr"]
-size = Vector2(35, 48.75)
+size = Vector2(14.75, 16.1875)
 
 [node name="easyenemy" type="CharacterBody2D" unique_id=1042908383]
 script = ExtResource("1_lsmnb")
 shape = SubResource("RectangleShape2D_3o6vc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=579326909]
-position = Vector2(-0.16798401, -0.16796875)
-scale = Vector2(0.513, 0.513)
+scale = Vector2(0.17187488, 0.16925025)
 texture = ExtResource("1_nt4vr")
 
 [node name="HealthComponent" type="Node" parent="." unique_id=1485391057]
@@ -59,13 +58,13 @@ target_mask = 2
 metadata/_custom_type_script = "uid://fnsv3jys50gi"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hurtbox" unique_id=756809121]
-position = Vector2(0.16798401, 0.16796875)
+position = Vector2(0.667984, 0.66796875)
 shape = SubResource("RectangleShape2D_evu7n")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=38672070]
-position = Vector2(5, -31)
-target_position = Vector2(200, 0)
+position = Vector2(10, -10)
+target_position = Vector2(202, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=330903893]
-position = Vector2(1.5, 6.375)
+position = Vector2(0.375, 1.90625)
 shape = SubResource("RectangleShape2D_nt4vr")

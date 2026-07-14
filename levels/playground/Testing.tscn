@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://du50w4d4ar72v" path="res://entities/minibosses/moth_mb.tscn" id="1_3aooo"]
 [ext_resource type="PackedScene" uid="uid://b5jeb55ado3ye" path="res://entities/player/player.tscn" id="1_cdcu8"]
 [ext_resource type="Texture2D" uid="uid://6bf654ikgf5d" path="res://assests/art/biomes/world_tileset.png" id="2_3aooo"]
+[ext_resource type="PackedScene" uid="uid://b3y1uvn4dcm1s" path="res://entities/enemies/jungle/easyenemy/easyenemy.tscn" id="4_p7ydj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p7ydj"]
 texture = ExtResource("2_3aooo")
@@ -143,7 +144,6 @@ sources/0 = SubResource("TileSetAtlasSource_p7ydj")
 
 [node name="MothMB" parent="." unique_id=1584721735 instance=ExtResource("1_3aooo")]
 position = Vector2(514, 115)
-current_stage = 3
 
 [node name="Player" parent="." unique_id=1225824840 groups=["player"] instance=ExtResource("1_cdcu8")]
 position = Vector2(575, 322)
@@ -152,3 +152,6 @@ position = Vector2(575, 322)
 tile_set = SubResource("TileSet_utk08")
 format = 2
 layer_0/tile_data = PackedInt32Array(1966100, 0, 0, 1966101, 0, 0, 1966102, 0, 0, 1966103, 0, 0, 1966104, 0, 0, 1966105, 0, 0, 1966106, 0, 0, 1966107, 0, 0, 1966108, 0, 0, 1966109, 0, 0, 1966110, 0, 0, 1966111, 0, 0, 1966112, 0, 0, 1966113, 0, 0, 1966114, 0, 0, 1966115, 0, 0, 1966116, 0, 0, 1966117, 0, 0, 1966118, 0, 0, 1966119, 0, 0, 1966120, 0, 0, 1966121, 0, 0, 1966122, 0, 0, 1966123, 0, 0, 1966124, 0, 0, 1966125, 0, 0, 1966126, 0, 0, 1966127, 0, 0, 1966128, 0, 0, 1966129, 0, 0, 1966130, 0, 0, 1966131, 0, 0, 1966132, 0, 0, 1966133, 0, 0, 1966134, 0, 0)
+
+[node name="easyenemy" parent="." unique_id=1042908383 instance=ExtResource("4_p7ydj")]
+position = Vector2(428, 434)

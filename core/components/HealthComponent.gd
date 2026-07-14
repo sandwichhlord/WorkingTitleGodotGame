@@ -42,4 +42,3 @@ func heal(amount: float) -> void:
 	health_changed.emit(current_health, max_health)
 	healed.emit(amount)
 	
-
